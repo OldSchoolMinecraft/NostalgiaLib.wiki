@@ -1,0 +1,1 @@
+<i>If you have any issues, questions or concerns, please don't hesitate to join <a href="">our Discord server</a> or DM me (moderator_man#4356).</i>
