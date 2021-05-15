@@ -14,6 +14,6 @@ Boom, you've created a command. But wait! Before you compile your plugin, you ne
 <b>Registering commands is very simple</b>
 
 * In your plugin class, create a new <code>NCommandManager</code> in the class scope called <code>commandManager</code>. <b><i>Initialize it!</i></b>
-* In the <code>onEnable</code> function, call <code>commandManager.register(this, new MyCommands())</code>
+* In the <code>onEnable</code> function, call <code>commandManager.register(new MyCommands())</code>
 
 Hope this helps!
